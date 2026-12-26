@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alfarel</title>
+<meta name="description" content="Alfarel, mahasiswa Teknik Informatika dengan minat pada hardware, backend, networking, dan otomatisasi (IoT).">
+<meta name="theme-color" content="#c3ccd3">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M4 3l8 6h8l8-6v17a12 10 0 0 1-24 0z' fill='%2305080b'/><path d='M8 17q4-5 7 1-4 3-7-1zM24 17q-4-5-7 1 4 3 7-1z' fill='%23f09a4b'/></svg>">
+<script>
+  // Ikut setelan sistem, kecuali pengunjung sudah memilih sendiri. Sebelum CSS supaya tidak berkedip.
+  let pilihan;
+  try {
+    pilihan = localStorage.gerak;
+    if (localStorage.bahasa === 'en') document.documentElement.lang = 'en';
+  } catch {}
+  document.documentElement.dataset.gerak = pilihan ?? (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'mati' : 'nyala');
+</script>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/lib/lenis.min.js" defer></script>
+<script src="js/laut.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/lib/gulir.min.js" defer></script>
+</head>
+<body>
+<canvas aria-hidden="true"></canvas>
+<div class="bingkai" aria-hidden="true"></div>
+
+<nav aria-label="Menu">
+  <a href="#awal" aria-current="true"><span lang="id">Awal</span><span lang="en">Home</span></a>
+  <a href="#tentang"><span lang="id">Tentang</span><span lang="en">About</span></a>
+  <a href="#proyek"><span lang="id">Proyek</span><span lang="en">Projects</span></a>
+  <a href="#kontak"><span lang="id">Kontak</span><span lang="en">Contact</span></a>
+</nav>
+<i class="lentera" aria-hidden="true"></i>
+
+<main>
+  <header id="awal">
+    <div>
+    <button type="button" id="gerak" hidden></button>
+    <h1 aria-label="Alfarel"><span aria-hidden="true" style="--n:0">A</span><span aria-hidden="true" style="--n:1">l</span><span aria-hidden="true" style="--n:2">f</span><span aria-hidden="true" style="--n:3">a</span><span aria-hidden="true" style="--n:4">r</span><span aria-hidden="true" style="--n:5">e</span><span aria-hidden="true" style="--n:6">l</span></h1>
+    <button type="button" id="bahasa" hidden><span>ID</span> / <span>EN</span></button>
+    </div>
+  </header>
+
+  <section id="tentang">
+    <h2><span lang="id">Halo, saya Alfarel.</span><span lang="en">Hi, I'm Alfarel.</span></h2>
+    <div>
+      <p><span lang="id">Mahasiswa Teknik Informatika dengan minat pada hardware, backend, networking, dan otomatisasi (IoT).</span><span lang="en">I'm an informatics student who enjoys hardware, backend, networking, and automation (IoT).</span></p>
+    </div>
+    <dl>
+      <div><dt><span lang="id">Bahasa</span><span lang="en">Languages</span></dt><dd>TypeScript, JavaScript, PHP, Python, Rust</dd></div>
+      <div><dt>Backend</dt><dd>Node.js, Baileys, Tokio, MySQL, SQLite</dd></div>
+      <div><dt>Networking</dt><dd>MikroTik, Winbox, Cisco Packet Tracer</dd></div>
+      <div><dt>IoT</dt><dd>Arduino, ESP32, ESP8266, Arduino IDE</dd></div>
+      <div><dt><span lang="id">Aplikasi</span><span lang="en">Apps</span></dt><dd>React, React Native, Expo, Capacitor</dd></div>
+    </dl>
+  </section>
+
+  <section id="proyek">
+    <h2><span lang="id">Proyek</span><span lang="en">Projects</span></h2>
+    <p><span lang="id">Klik namanya untuk melihat kodenya di GitHub.</span><span lang="en">Click a project to view its code on GitHub.</span></p>
+    <ul>
+      <li>
+        <h3><a href="https://github.com/Yenvys/LysiaWa">LysiaWa</a></h3>
+        <p><span lang="id">Bot WhatsApp serbaguna untuk grup. Bisa mengunduh video dari YouTube, TikTok, dan Instagram, membuat stiker, menghapus link di grup, sampai bermain catur dan RPG. Daftar perintah dan grup yang memakai bot ini ada di <a href="https://lysia.my.id/">lysia.my.id</a>.</span><span lang="en">A multipurpose WhatsApp bot for groups. It downloads videos from YouTube, TikTok, and Instagram, makes stickers, removes links in groups, and has games like chess and an RPG. The command list and the groups that use this bot are on <a href="https://lysia.my.id/">lysia.my.id</a>.</span> <small>Node.js, Baileys, SQLite</small></p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/Yenvys/Celrs">Celrs</a></h3>
+        <p><span lang="id">Kerangka bot WhatsApp yang ringan, ditulis dengan Rust. Fiturnya dipasang sebagai plugin, dan tiap perintah berjalan terpisah, jadi satu perintah yang error tidak mematikan botnya.</span><span lang="en">A lightweight WhatsApp bot framework written in Rust. Features are added as plugins, and each command runs on its own, so one failing command does not stop the bot.</span> <small>Rust, Tokio, SQLite</small></p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/Yenvys/MiawDo">MiawDo</a></h3>
+        <p><span lang="id">Aplikasi to-do list dengan maskot kucing. Tugas bisa dibagi jadi langkah kecil, diulang otomatis, dan diberi pengingat. Di Android, tugas bisa dicentang langsung dari widget di layar utama.</span><span lang="en">A to-do list app with a cat mascot. You can split tasks into small steps, repeat them automatically, and set reminders. On Android, you can tick off tasks from the home screen widget.</span> <small>React Native, Expo, SQLite</small></p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/Yenvys/Monny">Monny</a></h3>
+        <p><span lang="id">Aplikasi pencatat uang masuk dan keluar dari kas, rekening bank, dan dompet digital. Ada rekap pengeluaran per kategori, dan semua datanya tersimpan di HP tanpa perlu login.</span><span lang="en">An app that tracks money in and out of cash, bank accounts, and e-wallets. It sums up spending by category, and all data stays on your phone with no login.</span> <small>React, TypeScript, Capacitor</small></p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/Yenvys/Rotie">Rotié</a></h3>
+        <p><span lang="id">Website toko roti untuk tugas akhir Pemrograman Web. Pembeli memilih roti lalu memesan lewat WhatsApp. Di halaman admin, stok berkurang otomatis saat pesanan diproses, dan ada laporan penjualannya.</span><span lang="en">A bakery website for my Web Programming final project. Customers pick their bread and order through WhatsApp. On the admin page, stock goes down automatically when an order is processed, and there are sales reports.</span> <small>PHP, MySQL, JavaScript</small></p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/Yenvys/dcam">dcam</a></h3>
+        <p><span lang="id">Kamera virtual untuk Discord, Zoom, dan Google Meet. Saat kamu mengangkat dua jari, badanmu perlahan menghilang dari layar. Turunkan jarimu, dan kamu muncul lagi.</span><span lang="en">A virtual camera for Discord, Zoom, and Google Meet. When you raise two fingers, your body slowly disappears from the screen. Lower them and you come back.</span> <small>Python, OpenCV, MediaPipe</small></p>
+      </li>
+    </ul>
+  </section>
+
+  <footer id="kontak">
+    <div>
+      <h2><span lang="id">Terima kasih sudah mampir.</span><span lang="en">Thanks for stopping by.</span></h2>
+      <p><span lang="id">Kalau ada pertanyaan atau ingin mengerjakan sesuatu bersama, silakan hubungi saya.</span><span lang="en">If you have a question or want to work on something together, feel free to contact me.</span></p>
+      <dl>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/alfarll">@alfarll</a> (art <a href="https://www.instagram.com/yenfish_">@yenfish_</a>)</dd></div>
+        <div><dt>Telegram</dt><dd><a href="https://t.me/alflcv">@alflcv</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:enxxvl@gmail.com">enxxvl@gmail.com</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/Yenvys">Yenvys</a></dd></div>
+      </dl>
+      <p><a href="#awal"><span lang="id">Kembali ke atas</span><span lang="en">Back to top</span></a></p>
+    </div>
+    <div class="kucing" role="img"></div>
+  </footer>
+</main>
+</body>
+</html>
